@@ -1,0 +1,47 @@
+Build a comprehensive, ultra-detailed interactive 3D web application prototype in React + TypeScript + Three.js (with OrbitControls, smooth camera transitions, error boundaries, and a clean minimal dark-navy/slate scientific UI in Indonesian) for **ARCH-SHIELD** (PKM-GFT — Universitas Hasanuddin). Strictly EXCLUDE any medical clinic, hyperbaric therapy clinic, or medical B3 waste modules; keep *hyperbaric docking pod* strictly as a diver pressure-transfer pod.
+
+### 1. INDONESIA ARCHIPELAGO MAP WITH NODE PINS (Peta Titik Sebaran Indonesia)
+Create an interactive **Indonesia Archipelago Map view** (3D curved globe/bathymetric relief map with clean coastline borders, ALKI shipping lanes, and fault/megathrust overlay toggle):
+- Render **clickable node pins** (glowing markers + callout tags) showing where ARCH-SHIELD nodes are placed:
+  - **Primary Central Node (Hub Utama)**: **Selat Makassar (Koridor ALKI II)** — linking Kalimantan & Sulawesi; selectable as default active corridor.
+  - **High-Density Cluster (Sebaran Lebih Rapat)**: **Perairan Sekitar Pulau Jawa** (e.g., Selat Sunda / barat Jawa, Laut Jawa tengah/utara, selat/perairan timur Jawa — clearly labeled as *Konsep Sebaran Berbasis Kepadatan Penduduk*).
+  - **Secondary / Candidate Expansion Pins (Toggleable)**: Sumatra barat/ALKI I, Bali–Lombok/ALKI III, Maluku/Banda corridor, Papua/Sorong corridor — clearly badged as *"Kandidat Simulasi (Belum Final)"*.
+- Clicking any pin on the Indonesia map smoothly flies the camera into that node's **Dual-Node Bathymetric Scene** (`Shallow Hub` + `Deep Vault`), and a top breadcrumb lets the user jump back to `Peta Indonesia`.
+- Include a **Map Overlays** toggle: *Jalur ALKI I–III*, *Zona Sesar/Megathrust (Referensi)*, *Kepadatan Penduduk (Skematik)*, *Kabel Laut & Reroute AI*.
+
+### 2. UNIFIED DUAL-NODE 3D ARCHITECTURE (1 Model Terpadu)
+Each selected node renders as ONE unified underwater-coastal system:
+- **Shallow Hub (Zona Dangkal / Pesisir)**:
+  - Translucent ocean surface with gentle wave normals, depth-based fog, mangrove & seagrass restoration patches, coral nursery frames, cargo transfer dock, and **armored-and-buried** trunk lines.
+  - Toggleable **Modular Floating Helipad** (temporary crisis transfer for heavy helicopters, eVTOL/VTOL, and amphibious aircraft — NEVER a permanent airport roof on the deep vault).
+- **Deep Vault (Zona Dalam — Terpisah Secara Geologis)**:
+  - Semi-transparent **thermocline plane** and depth scale ruler (meters).
+  - **1 Central HUB** (command, variable buoyancy ballast, power bus, routing core) connected to **4 Main Units** using **spherical** and **hemispherical-end cylinder** pressure hulls (HY-steel/titanium/CFRP-inspired shading, bolted hatch rings, seals, cable penetrators, subtle anechoic coating):
+    1. **Unit 1 — Riset & Sensor**: marine biotech lab, closed-loop test bays, **cable-based tsunameter** nodes.
+    2. **Unit 2 — Evakuasi Selektif & Hunian**: quarters, **airlock**, **hyperbaric docking pod** (transfer tekanan saja), circadian lighting & biophilic cutaway.
+    3. **Unit 3 — Pangan & Bank Benih**: microalgae photobioreactors (green-lit tubular arrays), sprouting/hydroponic racks, cryogenic seed vault (< -150°C, orthodox vs. recalcitrant note).
+    4. **Unit 4 — Daya, Data & Dok Otonom**: battery/fuel-cell banks, Faraday EMP-proof data cold-storage, SWRO desalination & closed-loop water/waste separation (NO medical B3 waste), plus docked **cargo AUV**, **coral-restoration ROV**, and transfer capsule.
+
+### 3. UNCERTAINTY & EVACUATION CAPACITY SIMULATOR (Simulator Kondisi Tidak Menentu)
+Add a dedicated **Simulator Skenario & Kapasitas** panel (interactive sliders + scenario presets + live calculated outputs with clear formula/assumption tooltips):
+- **Evacuation & Occupancy Slider (`N` orang)**: range e.g. `10` to `1,000` (with a `"Belum Dikunci (Mode Simulasi)"` indicator). Dynamically calculates & visualizes:
+  - **Kebutuhan Ruang Bersih & Modul** (m² estimasi + status kepadatan Unit 2 & rasio ekspansi modul).
+  - **Air Bersih & SWRO** (L/hari + beban *brine dispersion* & *biofouling*).
+  - **Energi & Cadangan** (kW/MW estimasi + OTEC/kabel saat damai vs. baterai/fuel cell saat *lockdown*).
+  - **Pangan & Mikroalga** (L kultur fotobioreaktor referensi ±80–442 L/orang + stok *freeze-dried*/kecambah).
+  - **Pengolahan Limbah Tertutup** (aliran terpisah *greywater/blackwater*, nitrifikasi N–P, biogas, CO₂ capture).
+- **Lockdown Duration Slider (`Y` hari/bulan)**: dynamically shows autonomy burn-down bar & reserve margin.
+- **Depth Target Slider (`X` m)**: dynamically adjusts hydrostatic pressure readout `P = ρ × g × h`, hull thickness/material feasibility warning (e.g., flag if >4,000 m unvalidated), and EM **skin depth** reference (~0.27 m at 1 MHz in seawater).
+- **Uncertain Condition Presets (One-Click Stress Tests)**:
+  1. **Damai (Operasi Dual-Use Normal)**: Shallow Hub aktif, riset & blue carbon berjalan.
+  2. **Gempa/Megathrust + Tsunami**: aktivasi *cable-based tsunameter*, evakuasi selektif, *floating helipad* siaga.
+  3. **Instant Lockdown & Badai/EMP**: segel otomatis, *thermocline* & peredaman kolom air aktif, *Faraday EMP-proof* data lock.
+  4. **Sabotase / Kabel Putus (AI Self-Healing Reroute)**: 1 segmen kabel serat optik terputus (merah putus-putus) → animasi pengalihan ke *wet-mate junction node* lain + toggle *UWOC (450–520 nm)*, *Akustik*, *MI/VLF-ELF*, dan *LEO Pop-Up Buoy* burst singkat.
+  5. **Krisis Pedalaman / Banjir Bandang**: aktivasi transfer udara modular (helikopter berat / eVTOL / amfibi) & logistik benih/air.
+  6. **Lonjakan Evakuasi (Over-Capacity Alert)**: simulasi saat `N` melebihi kapasitas desain awal → tampilkan peringatan *bottleneck* (oksigen, ruang hunian, *airlock* queue) dan opsi *re-allocation* antar-simpul di Peta Indonesia.
+
+### 4. CAMERA PRESETS, CUTAWAYS & ANTI-OVERCLAIM GUARDRAILS
+- Camera presets: `Peta Indonesia`, `Overview Simpul`, `Potongan Kedalaman`, `Detail 1 HUB + 4 Unit`, `Jaringan & AI Reroute`.
+- Section Cutaway / X-Ray slider on Deep Vault + clickable module inspector drawer.
+- Performance: procedural geometries, `InstancedMesh`, lightweight shaders, no heavy external HDR/GLTF dependencies (smooth on 8 GB RAM laptops).
+- Persistent disclaimer: *"Simulasi konseptual PKM-GFT ARCH-SHIELD — parameter N, X, Y bersifat simulatif sebelum dikunci; bukan klaim stealth mutlak atau evakuasi massal."*

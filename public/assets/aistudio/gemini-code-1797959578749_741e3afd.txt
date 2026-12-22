@@ -1,0 +1,21 @@
+Build an interactive 3D web application prototype in React + Three.js (with OrbitControls, smooth camera presets, and clean minimal dark-navy/slate scientific UI) for **ARCH-SHIELD**, an Indonesian dual-use autonomous underwater architecture concept for PKM-GFT (no medical clinic or hyperbaric clinic modules).
+
+Core 3D Scene & Architecture:
+1. **Dual-Node System**:
+   - **Shallow Hub** (near coastal reef/mangrove/seagrass zone, subtle translucent water plane): marine research & blue-carbon restoration hub, coral nursery racks, cargo transfer dock, and optional deployable **modular floating helipad** (toggleable ON/OFF, no permanent airport roof on the deep vault).
+   - **Deep Vault** (deeper seafloor basin with bathymetric contour terrain, thermocline layer indicator, and optional **Instant Lockdown** state toggle):
+     - **1 Central HUB** (command, variable buoyancy control, power/routing).
+     - **4 Main Units** connected to the HUB using **spherical / hemispherical-end cylinder** pressure hulls (metallic marine HY-steel/titanium look, subtle anechoic coating, hatch/seal rings):
+       1. Lab & Cable-Based Tsunameter Node
+       2. Selective Evacuation & Living Module (with *hyperbaric docking pod* & *airlock*, NO clinic/decompression therapy unit)
+       3. Closed-Loop Food & Cryogenic Seed Bank (< -150°C photobioreactor + seed vault)
+       4. Power Reserve, Faraday EMP-Proof Data Cold-Storage, Water/Waste Loop & AUV/ROV Dock
+2. **Subsea Communication Layer** (toggleable layers):
+   - Ring/mesh fiber-optic cables with wet-mate junction nodes + animated AI self-healing reroute highlight (simulate cable cut & reroute).
+   - Short-range UWOC (450–520 nm) beam indicators, acoustic telemetry arcs, and a toggleable LEO pop-up buoy.
+
+Interactive Controls & Inspector Panel (Indonesian UI):
+- Mode switcher: **Damai (Shallow Hub Aktif)** | **Instant Lockdown (Deep Vault)** | **Pemulihan**.
+- Layer toggles: *Batimetri & Thermocline*, *Kabel & AI Routing*, *Floating Helipad*, *Label 1 HUB + 4 Unit*.
+- Click any module to open a concise side card showing role, closed-loop I/O summary (Energi, Air, Pangan, Limbah — without medical B3 waste), and editable master parameters: **Kapasitas (N orang)**, **Kedalaman Optimum (X m)**, **Durasi Isolasi (Y hari/bulan)** (defaulting to "Belum dikunci — konsultasi 24–27 Des").
+- Include a subtle non-overclaim disclaimer badge in Indonesian: "Prototipe konseptual PKM-GFT (bukan klaim stealth mutlak atau evakuasi massal)."

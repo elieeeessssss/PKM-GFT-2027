@@ -1,0 +1,6 @@
+{
+  "name": "ARCH-SHIELD 3D",
+  "description": "Prototipe visualisasi 3D interaktif arsitektur bawah laut otonom guna ganda ARCH-SHIELD (PKM-GFT).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
